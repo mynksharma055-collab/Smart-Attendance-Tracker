@@ -1,0 +1,5 @@
+SMART ATTENDANCE TRACKER - INSIGHTS
+Average Attendance: 81.13%
+Highest Attendance: 87.50%
+Lowest Attendance: 73.33%
+Students below 75%: 2
